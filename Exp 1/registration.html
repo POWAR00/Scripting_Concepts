@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+<h2 align="center">Student Registration Form</h2>
+
+<form onsubmit="showMessage(event)">
+
+    First Name:
+    <input type="text" name="fname" required>
+    <br><br>
+
+    Middle Name:
+    <input type="text" name="mname">
+    <br><br>
+
+    Last Name:
+    <input type="text" name="lname" required>
+    <br><br>
+
+    Address:
+    <textarea name="address" required></textarea>
+    <br><br>
+
+    Phone Number:
+    <input type="tel" name="phone" required>
+    <br><br>
+
+    Date of Birth:
+    <input type="date" name="dob" required>
+    <br><br>
+
+    Branch:
+    <select name="branch" required>
+        <option value="">Select Branch</option>
+        <option>Computer Science</option>
+        <option>Information Technology</option>
+        <option>Mechanical</option>
+        <option>Civil</option>
+        <option>Electronics</option>
+    </select>
+    <br><br>
+
+    College Name:
+    <select name="college" required>
+        <option value="">Select College</option>
+        <option>D.Y. Patil College</option>
+        <option>Walchand College</option>
+        <option>Government College</option>
+        <option>Rajarambapu Institute of Technology</option>
+        <option>Other</option>
+    </select>
+    <br><br>
+
+    Year:
+    <select name="year" required>
+        <option value="">Select Year</option>
+        <option>First Year</option>
+        <option>Second Year</option>
+        <option>Third Year</option>
+        <option>Final Year</option>
+    </select>
+    <br><br>
+
+    Gender:
+    <input type="radio" name="gender" value="Male" required> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other
+    <br><br>
+
+    Ethnicity:
+    <input type="text" name="ethnicity">
+    <br><br>
+
+    Technical Skills:
+    <br>
+    <input type="checkbox" name="skill" value="C"> C
+    <input type="checkbox" name="skill" value="C++"> C++
+    <input type="checkbox" name="skill" value="Java"> Java
+    <input type="checkbox" name="skill" value="Python"> Python
+    <input type="checkbox" name="skill" value="HTML"> HTML
+    <input type="checkbox" name="skill" value="CSS"> CSS
+    <input type="checkbox" name="skill" value="JavaScript"> JavaScript
+    <br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+
+</form>
+
+<script>
+function showMessage(event) {
+    event.preventDefault();
+
+    alert("Registration Successfully Completed!");
+
+    document.querySelector("form").reset();
+}
+</script>
+
+</body>
+</html>
